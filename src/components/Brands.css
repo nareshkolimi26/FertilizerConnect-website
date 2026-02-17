@@ -1,0 +1,48 @@
+.brands-section {
+  padding: 60px 0;
+  background: white;
+}
+
+.brands-title {
+  text-align: center;
+  font-size: 14px;
+  color: var(--gray-500);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 500;
+  margin-bottom: 40px;
+}
+
+.brands-grid {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 40px 60px;
+}
+
+.brand-item {
+  opacity: 0.7;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.brand-item:hover {
+  opacity: 1;
+  transform: scale(1.05);
+}
+
+.brand-logo {
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+@media (max-width: 768px) {
+  .brands-grid {
+    gap: 30px 40px;
+  }
+
+  .brand-logo {
+    font-size: 16px;
+  }
+}
